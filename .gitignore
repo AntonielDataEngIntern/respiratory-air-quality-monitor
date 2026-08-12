@@ -1,0 +1,25 @@
+# Configurações de ambiente (dados sensíveis)
+.env
+# Credenciais e chaves (padrão para arquivos JSON de credenciais)
+*credential*.json
+*credentials*.json
+auth.json
+client_secret*.json
+# Dados do projeto e arquivos temporários
+data/raw/
+tmp/
+# Pastas de dependências e ambiente virtual
+venv/
+.venv/
+env/
+# Arquivos de log
+logs/
+*.log
+# Caches do Python (usando coringa)
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Pastas de IDEs (opcional, mas recomendado)
+.vscode/
+.idea/
