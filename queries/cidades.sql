@@ -18,3 +18,6 @@ create table Cidades (
 	sensacao_termica_celsius int,
 	primary key (cidade, data_da_poluicao)
 );
+
+insert into cidades (cidade, temperatura, umidade_do_ar, sensacao_termica_celsius)
+values ("São Paulo", 30, 90, 38);
