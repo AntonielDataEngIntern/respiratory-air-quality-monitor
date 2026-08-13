@@ -12,6 +12,7 @@ tmp/
 venv/
 .venv/
 env/
+
 # Arquivos de log
 logs/
 *.log
